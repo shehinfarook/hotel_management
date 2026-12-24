@@ -51,7 +51,7 @@ const Navbar = () => {
   return (
     <>
       <nav className="navbar">
-        <Link to="/" className="nav-brand">🍽 RestaurantOS</Link>
+        <Link to="/" className="nav-brand">SeatBite</Link>
         <button className="hamburger" onClick={() => setOpen(!open)} aria-label="menu">
           <span /><span /><span />
         </button>

@@ -48,7 +48,7 @@ const CartPage = () => {
         <strong>Total: ₹{total.toFixed(2)}</strong>
       </div>
       <textarea
-        placeholder="Special instructions (optional)"
+        placeholder="Special instructions"
         value={note}
         onChange={(e) => setNote(e.target.value)}
         className="note-input"
